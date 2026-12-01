@@ -9,9 +9,9 @@ Investigate why the Google Pixel Watch application occasionally present network 
 
 Occationally the following prompt popped out requesting to select a network connection on the Android phone from "Google Pixel Watch":
 
-![Screenshot](Screenshot_20261019-120633.png)
-![Screenshot](Screenshot_20261029-190859.png)
-![Screenshot](Screenshot_20261201-124934.png)
+![Screenshot](Screenshot_20261019-120633-fs8.png)
+![Screenshot](Screenshot_20261029-190859-fs8.png)
+![Screenshot](Screenshot_20261201-124934-fs8.png)
 
 ## Investigation findings
 
